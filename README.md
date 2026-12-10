@@ -4,6 +4,26 @@
   <img src="assets/p-csdsai-super-workspace.webp" alt="Xiao G and the CS, DS, and AI robots share a workshop with code, chips, statistical plots, agent workflows, and a robot arm" width="100%">
 </p>
 
+## AI research agenda — five open research directions
+
+*Updated 2026-12-10. These are active research interests and invitations to collaborate, not claims of completed experiments.*
+
+| Research direction | Topics and questions |
+| --- | --- |
+| **1. Foundation Models & Model Lifecycle** | Pre-training: data, architectures, scaling and training efficiency. Post-training: supervised fine-tuning, preference optimization, reinforcement learning and alignment. Weight-level adaptation: fine-tuning, adapters, merging, distillation and quantization. Model variants and release strategies: what trade-offs emerge across quality, reasoning budget, latency and cost? |
+| **2. AI Infrastructure** | GPU/CPU scheduling, heterogeneous hardware, distributed compute, memory capacity and bandwidth, interconnects, workload placement, isolation, resource allocation and multi-objective optimization. How can we maximize useful intelligence output under a fixed compute budget? |
+| **3. Agent Harness & Multi-Agent Systems** | Harness design, tool use, planning, context management, memory, actor–verifier architectures, agent collaboration, orchestration, reliability, observability, policy enforcement and recovery. When is collaboration worth its additional compute and coordination overhead? |
+| **4. Benchmarks & Experimental Design** | Benchmark construction and analysis, fair baselines, controlled experiments, ablations, reproducibility, statistical uncertainty, scenario-dependent metrics, sensitivity analysis and optimization. How can we design experiments that reveal why a method works rather than merely report a score? |
+| **5. Inference & Serving** | vLLM, SGLang, CUDA, PyTorch, Triton, KV-cache management, batching, parallelism, quantization, kernel efficiency, and hardware-aware model serving. How can we improve throughput, tail latency, memory utilization and cost while preserving task quality? |
+
+**Model release research.** We are interested in how fast/lightweight, high-capability and extended-reasoning model variants are designed, configured, evaluated and released. Changes to model weights (including checkpoint adaptation) are distinct from decoding parameters, inference-time compute budgets, routing and serving configurations. Commercial release names alone do not establish which mechanisms or weights are used.
+
+**Cross-layer research question:** how can we maximize quality, reliability and useful intelligence per unit of compute, time and cost — from training and model adaptation to inference and agent execution?
+
+We welcome public papers, open-source implementations, benchmarks, reproducible experiments, unfinished ideas, and negative results. We value evidence, clearly stated assumptions and limitations, and respectful discussion. English and Chinese are welcome. No confidential material or unauthorized data.
+
+**Join the research:** [Technical discussions](https://github.com/pengpengyi92/p-csdsai/discussions) · [Open call for papers, projects and benchmarks (#10)](https://github.com/pengpengyi92/p-csdsai/issues/10) · [P-Community](https://github.com/pengpengyi92/p-community).
+
 ## 2026-11-18 - HKUDS AutoSwarm under AI
 
 [AutoSwarm 收录卡](repo/ai/agents-and-swarms/autoswarm.md) · [AI 分类](repo/ai/README.md)。
