@@ -2,7 +2,17 @@
 
 [All 14 outlines](../courses/README.md) · [Pilot lesson](../labs/README.md) · [Reading library](../resources/README.md)
 
-The paths below are routes through the same course directory. Follow a link for its prerequisite checklist. Skip a step if you can already produce the proposed evidence.
+[Choose a learning goal](../README.md#learning-paths): computing systems, data science, machine learning, reinforcement learning, or AI systems and agents. The homepage distinguishes available outlines from planned modules.
+
+## Before choosing a project
+
+- **Data science:** DS201 draws on both [DS101 statistics](../courses/DS101-statistics/README.md) and [CS202 databases](../courses/CS202-databases/README.md). Use the pilot to check your understanding of denominators.
+- **Learning and decisions:** [AI101](../courses/AI101-machine-learning/README.md) follows DS201. [AI201](../courses/AI201-deep-learning/README.md) prepares you for both policy evaluation and language models.
+- **Agents:** bring [CS302 networking](../courses/CS302-computer-networks/README.md) and [AI301 language models](../courses/AI301-large-language-models/README.md) together in [AI302 infrastructure](../courses/AI302-ai-infrastructure/README.md) before designing an agent budget.
+
+## Four project routes
+
+These routes combine the same outlines around a proposed deliverable. Follow each link for its prerequisite checklist. Skip a step if you can already produce the proposed evidence.
 
 | Learning path | Route | What to build |
 | --- | --- | --- |
