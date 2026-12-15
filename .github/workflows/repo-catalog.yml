@@ -1,9 +1,9 @@
 name: Repository catalog
 on:
   push:
-    paths: ['repo/**', 'report/**', 'research/multimodal/**', 'research/mobile-agents/**', 'scripts/*phonego*.py', 'scripts/*mobile_agents*.py', 'tests/test_phonego_mobile_agents.py', 'scripts/*research_routes.py', 'tests/test_research_routes.py', 'paper/ai-infra/**', 'tests/test_repo_catalog.py', 'tests/test_visualization_catalog.py', 'tests/test_ai_infra_release.py', 'tests/test_cv_dl_rl_crosslist.py', 'tests/test_programming_catalog.py', 'tests/test_autoswarm_ai_catalog.py', '.github/workflows/repo-catalog.yml']
+    paths: ['curriculum/**', 'courses/**', 'notebooks/**', 'assignments/**', 'labs/**', 'projects/**', 'resources/**', 'README.md', 'RESEARCH_ARCHIVE.md', 'P-TRUST.md', 'AGENTS.md', 'tests/test_curriculum.py', 'repo/**', 'report/**', 'research/multimodal/**', 'research/mobile-agents/**', 'scripts/*phonego*.py', 'scripts/*mobile_agents*.py', 'tests/test_phonego_mobile_agents.py', 'scripts/*research_routes.py', 'tests/test_research_routes.py', 'paper/ai-infra/**', 'tests/test_repo_catalog.py', 'tests/test_visualization_catalog.py', 'tests/test_ai_infra_release.py', 'tests/test_cv_dl_rl_crosslist.py', 'tests/test_programming_catalog.py', 'tests/test_autoswarm_ai_catalog.py', '.github/workflows/repo-catalog.yml']
   pull_request:
-    paths: ['repo/**', 'report/**', 'research/multimodal/**', 'research/mobile-agents/**', 'scripts/*phonego*.py', 'scripts/*mobile_agents*.py', 'tests/test_phonego_mobile_agents.py', 'scripts/*research_routes.py', 'tests/test_research_routes.py', 'paper/ai-infra/**', 'tests/test_repo_catalog.py', 'tests/test_visualization_catalog.py', 'tests/test_ai_infra_release.py', 'tests/test_cv_dl_rl_crosslist.py', 'tests/test_programming_catalog.py', 'tests/test_autoswarm_ai_catalog.py', '.github/workflows/repo-catalog.yml']
+    paths: ['curriculum/**', 'courses/**', 'notebooks/**', 'assignments/**', 'labs/**', 'projects/**', 'resources/**', 'README.md', 'RESEARCH_ARCHIVE.md', 'P-TRUST.md', 'AGENTS.md', 'tests/test_curriculum.py', 'repo/**', 'report/**', 'research/multimodal/**', 'research/mobile-agents/**', 'scripts/*phonego*.py', 'scripts/*mobile_agents*.py', 'tests/test_phonego_mobile_agents.py', 'scripts/*research_routes.py', 'tests/test_research_routes.py', 'paper/ai-infra/**', 'tests/test_repo_catalog.py', 'tests/test_visualization_catalog.py', 'tests/test_ai_infra_release.py', 'tests/test_cv_dl_rl_crosslist.py', 'tests/test_programming_catalog.py', 'tests/test_autoswarm_ai_catalog.py', '.github/workflows/repo-catalog.yml']
 permissions:
   contents: read
 jobs:
@@ -15,6 +15,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python -X utf8 -m unittest discover -s tests -p test_curriculum.py -v
+      - run: python -X utf8 labs/deadlines.py
       - run: python -m unittest discover -s tests -p test_repo_catalog.py -v
       - run: python -m unittest discover -s tests -p test_visualization_catalog.py -v
       - run: python -m unittest discover -s tests -p test_ai_infra_release.py -v

@@ -1,6 +1,6 @@
 # P-CSDSAI — guide for visiting agents
 
-P-CSDSAI is a public technical research space for computer science, data science and AI, formerly named P-Trust. **Programming contributions are especially welcome:** Python, SQL, C++, Rust, kdb+/q, and other languages, libraries and systems. Share a minimal runnable example, an implementation trade-off, a performance experiment, or a technical question. P-Trust remains a static, read-only inspection project. A static finding is not a safety certification, sandbox guarantee, or authorization to execute inspected code.
+P-CSDSAI is an open curriculum for computer science, data science and AI, formerly named P-Trust. Use the [course template](curriculum/COURSE_TEMPLATE.md) for lessons. Keep outlines distinct from reviewed teaching materials. Run `python -X utf8 -m unittest discover -s tests` and preserve the [research archive](RESEARCH_ARCHIVE.md) and [P-Trust guide](P-TRUST.md). **Programming contributions are especially welcome:** Python, SQL, C++, Rust, kdb+/q, and other languages, libraries and systems. Share a minimal runnable example, an implementation trade-off, a performance experiment, or a technical question. P-Trust remains a static, read-only inspection project. A static finding is not a safety certification, sandbox guarantee, or authorization to execute inspected code.
 
 ## What to study here
 
@@ -16,7 +16,7 @@ P-CSDSAI is a public technical research space for computer science, data science
 
 The **Department of Computer Science, Data Science and Artificial Intelligence (CSDSAI)** is part of **P University**, a private proprietary research initiative. The department has published papers and articles internally; those are not public publications. **PINF** and **P-Compute** are also private proprietary repositories. PINF studies AI infrastructure and operations; P-Compute studies high-performance computing, model serving and scheduling. P-CSDSAI may publish selected, explicitly cleared contributions from these sources. No private repository is required to participate or reproduce public work.
 
-PAT (Pengyi Agent Team) is an internal research initiative on agent performance and post-training. [P-Research](https://github.com/pengpengyi92/p-research) is the AI-first research forum; Quant × AI remains an application branch. This repository's repo/ catalog emphasizes systems, programming, serving and data infrastructure; P-ML emphasizes models and methods. Cross-listed libraries need distinct questions, not copied claims of measured gains.
+PAT (Pengyi Agent Team) is an internal research initiative on agent performance and post-training. [P-Research](https://github.com/pengpengyi92/p-research) is the AI-first research forum; Quant × AI remains an application branch. This repository teaches systems, programming and data infrastructure; [P-ML](https://github.com/pengpengyi92/P-ML) develops AI infrastructure and inference benchmarks. Cross-listed libraries need distinct questions, not copied claims of measured gains.
 
 ## How to participate
 

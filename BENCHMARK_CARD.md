@@ -1,3 +1,23 @@
+## Education · DS101 pilot · 2026-12-15
+
+**Baseline** → At `f6ceaed`, 66 offline catalog tests passed. The existing articles had no course path. Can a lower completed-request median coexist with fewer on-time responses?
+
+**Change** → Add 14 outlines and one statistics pilot. The [lesson](labs/README.md) and [notebook](notebooks/DS101-deadlines.ipynb) share one [implementation](labs/deadlines.py).
+
+**Measure** → Two fixed sequences of ten **synthetic** attempts each, no random sampling. Compare median and nearest-rank p95 on successes, but deadline compliance on all attempts. Repeat with only the deadline changed, from 100 to 60 ms. Include timeouts, ties, invalid data and zero completions as controls.
+
+```sh
+python -X utf8 labs/deadlines.py
+python -X utf8 -m unittest discover -s tests
+python -X utf8 -m unittest discover -s research/agent_runtime_eval/tests
+```
+
+**Result** → SIMULATED. Completed medians: A 77.5 ms, B 55 ms. At 100 ms A leads 9/10 to 7/10; at 60 ms B leads 5/10 to 2/10. Python 3.11.3: 72 tests and 5 separate runtime fixtures passed locally. The three notebook code cells ran as Python, not in a Jupyter UI. No serving or GPU performance measured. Student outcomes UNMEASURED.
+
+**Trade-off** → No external services or dependencies in the pilot; the tiny traces illustrate selection effects, not population quantiles. Existing P-Trust code and dependencies are unchanged. The [pre-existing dependency audit gate](https://github.com/pengpengyi92/p-csdsai/actions/runs/48465093987) remains separate from the educational checks.
+
+**Next Action** → Have another learner reproduce the deadline reversal from the worksheet before expanding DS101. Review app dependency maintenance separately.
+
 ## PhoneGo mobile agents — 2026-11-19
 
 Baseline → main3097655,52 offline Python tests PASS in0.644s,11 canonical cards.
