@@ -2,7 +2,8 @@
 
 - [x] P0: Keep public readings and P-Trust documentation reachable; validate all 14 outlines, the template and reciprocal navigation to P-ML.
 - [x] P0: Verify the DS101 pilot with fixed traces, deadline boundaries, missing data and invalid inputs. See the [benchmark card](BENCHMARK_CARD.md).
-- [ ] P0: Resolve the [existing P-Trust dependency audit failure](https://github.com/pengpengyi92/p-csdsai/actions/runs/48465093987) in a separately reviewed maintenance change. Require the unchanged high-severity gate and app regression checks.
+- [x] P0: Resolve the [existing P-Trust dependency audit failure](https://github.com/pengpengyi92/p-csdsai/actions/runs/48465093987) in a separately reviewed maintenance change. Require the unchanged high-severity gate and app regression checks.
+- [ ] P1: Recheck the 7 moderate development audit entries after compatible lint tooling updates; preserve the high gate.
 - [ ] P1: Develop CS102's parser practical and test invalid rows and line numbers before promoting the outline.
 - [ ] P1: Turn the AI302 queue outline into a classroom lab. Distinguish simulated traces from any independently measured results in P-ML.
 

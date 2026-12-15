@@ -14,9 +14,20 @@ python -X utf8 -m unittest discover -s research/agent_runtime_eval/tests
 
 **Result** → SIMULATED. Completed medians: A 77.5 ms, B 55 ms. At 100 ms A leads 9/10 to 7/10; at 60 ms B leads 5/10 to 2/10. Python 3.11.3: 72 tests and 5 separate runtime fixtures passed locally. The three notebook code cells ran as Python, not in a Jupyter UI. No serving or GPU performance measured. Student outcomes UNMEASURED.
 
-**Trade-off** → No external services or dependencies in the pilot; the tiny traces illustrate selection effects, not population quantiles. Existing P-Trust code and dependencies are unchanged. The [pre-existing dependency audit gate](https://github.com/pengpengyi92/p-csdsai/actions/runs/48465093987) remains separate from the educational checks.
+**Trade-off** → No external services or dependencies in the pilot; the tiny traces illustrate selection effects, not population quantiles. The teaching change at 6eed70f left P-Trust code and dependencies unchanged. The [pre-existing dependency audit gate](https://github.com/pengpengyi92/p-csdsai/actions/runs/48465093987) remains separate from the educational checks.
 
-**Next Action** → Have another learner reproduce the deadline reversal from the worksheet before expanding DS101. Review app dependency maintenance separately.
+**Next Action** → Have another learner reproduce the deadline reversal from the worksheet before expanding DS101. See the separate tooling check below.
+
+## Curriculum CI compatibility · 2026-12-15
+
+| Step | Evidence |
+| --- | --- |
+| Baseline | [6eed70f quality run](https://github.com/pengpengyi92/p-csdsai/actions/runs/49567240890) stopped at the existing high audit gate: 1 critical, 3 high and 7 moderate package entries. |
+| Change | Development-only Wrangler 4.162.0 → 4.171.0, resolving ws 8.23.1, and compatible cross-spawn 7.1.2. No override, application source, production dependency, Worker configuration or policy change. |
+| Measure | Node 24.18.0; npm ci --ignore-scripts; npm run check; npm audit --audit-level=high; npm audit --omit=dev. Keep browser fixtures in the existing CI. |
+| Result | Local checks and build passed (45 Vitest tests); zero high/critical entries, 7 moderate development entries, zero reported production entries. This is a dependency snapshot, not a security guarantee. |
+| Trade-off | Emulator and packaging tools advance; the existing Node floor stays unchanged. No production deployment or live third-party scan. |
+| Next Action | Review the remaining minimatch chain separately. Require both hosted workflows before integration. |
 
 ## PhoneGo mobile agents — 2026-11-19
 
