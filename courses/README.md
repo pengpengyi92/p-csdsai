@@ -1,6 +1,6 @@
 # Course directory
 
-[Learning paths](../curriculum/README.md) · [Course template](../curriculum/COURSE_TEMPLATE.md) · [Start the DS101 pilot](../labs/README.md)
+[Learning paths](../curriculum/README.md) · [Course template](../curriculum/COURSE_TEMPLATE.md) · [Start the DS101 pilot](../labs/README.md) · [External AI learning library](../resources/ai-course-library/README.md)
 
 These are **outlines**, not completed courses. Each one has a question, a practical and a concrete deliverable. Prerequisites are recommendations: equivalent experience counts.
 

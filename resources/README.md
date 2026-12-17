@@ -1,5 +1,7 @@
 # Reading library
 
+**[AI Learning Library](ai-course-library/README.md)** — two cross-listed Bojie Li textbooks plus selected university courses and MOOC references, with access boundaries and original learning routes.
+
 Choose a question from the [course directory](../courses/README.md), then pick a public reading. The following are existing references and research, not completed lectures or benchmark claims.
 
 | Question | Start with | Try next |
