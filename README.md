@@ -33,6 +33,7 @@ P-CSDSAI is an open educational initiative for students, educators, researchers,
 
 ## 📢 News
 
+- **2026-12-18** · [AI Learning Library](resources/ai-course-library/README.md): external textbooks, Stanford, UCLA, Berkeley, MIT and AutoGen learning routes, with a distinct agentic quantitative research branch. The 14 internal outlines and DS101 pilot remain unchanged.
 - **2026-12-15** · The [course directory](courses/README.md) opens with **14 outlines and one runnable pilot lesson**. Follow one of [five learning paths](#learning-paths) or [propose a lesson](https://github.com/pengpengyi92/p-csdsai/issues).
 - **2026-12-10** · [Five open AI research directions](RESEARCH_ARCHIVE.md#ai-research-agenda--five-open-research-directions) remain available as project questions.
 
